@@ -56,6 +56,7 @@ If you play any music from your file system, this controlls the root directory r
 That is, if you command the bot to play `never_gonna_give_you_up.mp3` while setting the root directory to `/home/rick/music`, the bot will search for the file `/home/rick/music/never_gonna_give_you_up.mp3`.
 By default, the directory is initialized to the directory in which you dropped the bot's executable, which is likely not where you want it.
 Just enter the path to wherever you store the music you want to play with the bot.
+[Configuration Options](https://github.com/florian1345/rambot/wiki/Configuration-Options) offers a full list of the options present in this file and what you can do with them.
 
 Finally, to give the bot some actual functionality, we add some plugins.
 Just drop all plugin files (the `*.so` or `*.dll` files) in the `plugins` directory created by the bot on first launch.

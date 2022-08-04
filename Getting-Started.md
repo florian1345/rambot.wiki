@@ -1,4 +1,4 @@
-In this chapter, we learn how to set up your own Rambot.
+In this chapter, you will learn how to set up your own Rambot.
 
 # Obtaining an executable
 
